@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+vorschau/
+tests/bilder/
+.dev.vars
+.env*
+*.zip

@@ -1,0 +1,16 @@
+{
+  "name": "adinotes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bauen": "node werkzeug/bauen.mjs",
+    "start": "npm run bauen && wrangler d1 execute adinotes --local --file=schema.sql && wrangler pages dev",
+    "test:browser": "node tests/browser.mjs",
+    "vorschau": "node werkzeug/vorschau.mjs",
+    "datenbank": "wrangler d1 execute adinotes --remote --file=schema.sql",
+    "veroeffentlichen": "npm test && npm run bauen && wrangler pages deploy"
+  },
+  "devDependencies": { "wrangler": "4.177.0", "qrcode-generator": "1.4.4" }
+}

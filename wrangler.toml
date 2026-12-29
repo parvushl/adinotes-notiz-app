@@ -1,0 +1,13 @@
+name = "adinotes"
+pages_build_output_dir = "app"
+compatibility_date = "2026-12-01"
+
+[vars]
+MAX_TRESORE = "1"     # nur für dich; jede weitere Anmeldung wird abgewiesen
+MB_JE_TRESOR = "400"  # kostenloser Tarif: 500 MB je Datenbank
+
+[[d1_databases]]
+binding = "DB"
+database_name = "adinotes"
+# Nach „npx wrangler d1 create adinotes“ hier die ausgegebene Kennung eintragen:
+database_id = "00000000-0000-0000-0000-000000000000"
